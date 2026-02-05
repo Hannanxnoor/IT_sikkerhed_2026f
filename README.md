@@ -84,3 +84,21 @@ print(can_access(True, True))
 print(can_access(True, False))
 print(can_access(False, True))
 print(can_access(False, False))
+
+## Security Gates – Placering af testopgaver (lavede et pænere tabel på word men den kan kun opstilles sådan her :c) 
+
+| Opgave | Security gate | Hvorfor |
+|------|---------------|--------|
+| Ækvivalensklasser | Code / Dev gate | Anvendes til at sikre korrekt input validering ved at opdele data i gyldige og ugyldige klasser allerede på kode niveau. |
+| Grænseværditest | Code / Dev gate | Bruges til at verificere, at systemet håndterer input korrekt ved de tilladte grænser og undgår fejl ved kanttilfælde. |
+| CRUD(L) | Integration gate | Tester oprettelse, ændring og sletning af brugere og sikrer korrekt autorisation og adgang mellem systemdele. |
+| Cycle process test | System gate | Tester at login processen fungerer korrekt og stabilt gennem gentagne forløb og fejlsituationer. |
+| Test pyramiden | Code / Dev gate | Her er fokus på unit , integration og systemtests og sikrer kvalitet før integration og release. |
+| Decision table test | System gate | Validerer kompleks adgangslogik ved at teste alle relevante kombinationer af betingelser og handlinger. |
+
+
+
+
+
+
+
