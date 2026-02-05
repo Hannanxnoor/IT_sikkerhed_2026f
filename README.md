@@ -1,4 +1,4 @@
-# IT_sikkerhed_2026f
+# IT_sikkerhed_2026f tjek 5feb.py filen for bedre opstilles af opgaverne :D
 
 
 # IT-sikkerhed emne: Login & adgangskontrol
